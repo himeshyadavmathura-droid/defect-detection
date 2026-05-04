@@ -1,0 +1,5 @@
+tflite-runtime
+pillow
+numpy
+opencv-python-headless
+requests
